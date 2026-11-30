@@ -83,15 +83,15 @@ trial — so these are the live Intune console captures the mapping above is
 grounded in. All taken Nov 29, 2026, in the Microsoft 365 Business Premium
 trial tenant; every page verified non-blank.
 
-- `screenshots/intune-7zip-win32-app.pdf` — "7-Zip 25.00 (x64)", the Win32
+- [intune-7zip-win32-app.pdf](screenshots/intune-7zip-win32-app.pdf) — "7-Zip 25.00 (x64)", the Win32
   app: publisher, version, package file, assigned Yes.
-- `screenshots/intune-update-ring-pilot.pdf` — "Lab Update Ring - Pilot":
+- [intune-update-ring-pilot.pdf](screenshots/intune-update-ring-pilot.pdf) — "Lab Update Ring - Pilot":
   GA channel, 0-day deferrals, active hours 8 AM–5 PM, assigned to All
   devices.
-- `screenshots/intune-autopilot-profile.pdf` — "Lab Autopilot User driven
+- [intune-autopilot-profile.pdf](screenshots/intune-autopilot-profile.pdf) — "Lab Autopilot User driven
   Entra join": user-driven, Entra joined, assigned to All devices.
-- `screenshots/intune-esp-overview.pdf` and
-  `screenshots/intune-esp-properties.pdf` — "Lab ESP - Show progress":
+- [intune-esp-overview.pdf](screenshots/intune-esp-overview.pdf) and
+  [intune-esp-properties.pdf](screenshots/intune-esp-properties.pdf) — "Lab ESP - Show progress":
   show progress Yes, block device use No, assigned to All devices.
 
 ## Migration Plan
